@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Test - 2 Minutes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Typing Speed Test (2 Minutes)</h1>
+
+    <p id="text">
+        Practice typing to improve your speed and accuracy. Keep typing until the timer ends.
+    </p>
+
+    <textarea id="input" placeholder="Start typing here..." disabled></textarea>
+
+    <div class="info">
+        <p>Time Left: <span id="time">120</span> sec</p>
+        <p>Words: <span id="words">0</span></p>
+        <p>Characters: <span id="chars">0</span></p>
+    </div>
+
+    <button onclick="startTest()">Start Test</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
